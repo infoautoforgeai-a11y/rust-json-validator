@@ -1,0 +1,9 @@
+[package]
+name = "rust-json-validator"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Validate JSON documents with useful diagnostics."
+
+[dependencies]
+serde_json = "1"
